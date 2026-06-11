@@ -1,0 +1,10 @@
+venv/
+.env
+.pytest_cache/
+__pycache__/
+tests/
+*.pdf
+.uvicorn.pid
+.uvicorn.port
+.vscode/
+.DS_Store

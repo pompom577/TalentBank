@@ -1,0 +1,23 @@
+{
+  "total_logins": 184,
+  "resumes_parsed": 67,
+  "active_sessions": 23,
+  "mentor_bookings": 31,
+  "top_booths": [
+    { "booth_id": "maybank", "company": "Maybank", "visits": 48 },
+    { "booth_id": "shell", "company": "Shell", "visits": 42 },
+    { "booth_id": "kpmg", "company": "KPMG", "visits": 37 },
+    { "booth_id": "huawei", "company": "Huawei", "visits": 35 },
+    { "booth_id": "allianz", "company": "Allianz", "visits": 29 }
+  ],
+  "applications_over_time": [
+    { "hour": "09:00", "count": 4 },
+    { "hour": "10:00", "count": 9 },
+    { "hour": "11:00", "count": 14 },
+    { "hour": "12:00", "count": 8 },
+    { "hour": "13:00", "count": 6 },
+    { "hour": "14:00", "count": 12 },
+    { "hour": "15:00", "count": 10 },
+    { "hour": "16:00", "count": 4 }
+  ]
+}

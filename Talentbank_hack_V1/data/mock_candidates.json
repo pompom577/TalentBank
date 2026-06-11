@@ -1,0 +1,112 @@
+[
+  {
+    "id": "aaaaaaaa-0000-0000-0000-000000000001",
+    "candidate_id": "aaaaaaaa-0000-0000-0000-000000000001",
+    "name": "Lai Ee Loon",
+    "skills": ["Python", "FastAPI", "SQL", "Machine Learning", "Power BI"],
+    "university": "Asia Pacific University",
+    "graduation_year": 2026,
+    "projects": "Built an AI resume parser and a dashboard for career fair matching.",
+    "resume_url": "mock://resumes/lai-ee-loon.pdf",
+    "score": 0.94
+  },
+  {
+    "id": "aaaaaaaa-0000-0000-0000-000000000002",
+    "candidate_id": "aaaaaaaa-0000-0000-0000-000000000002",
+    "name": "Nur Aisyah Rahman",
+    "skills": ["Angular", "TypeScript", "PrimeNG", "Figma"],
+    "university": "Sunway University",
+    "graduation_year": 2025,
+    "projects": "Created a responsive student portal with profile onboarding.",
+    "resume_url": "mock://resumes/nur-aisyah.pdf",
+    "score": 0.88
+  },
+  {
+    "id": "aaaaaaaa-0000-0000-0000-000000000003",
+    "candidate_id": "aaaaaaaa-0000-0000-0000-000000000003",
+    "name": "Jason Tan",
+    "skills": ["Cybersecurity", "Linux", "Risk", "SQL"],
+    "university": "Taylor's University",
+    "graduation_year": 2026,
+    "projects": "Implemented a vulnerability reporting workflow for campus systems.",
+    "resume_url": "mock://resumes/jason-tan.pdf",
+    "score": 0.86
+  },
+  {
+    "id": "aaaaaaaa-0000-0000-0000-000000000004",
+    "candidate_id": "aaaaaaaa-0000-0000-0000-000000000004",
+    "name": "Priya Nair",
+    "skills": ["Statistics", "Python", "Excel", "Data Analysis"],
+    "university": "Universiti Malaya",
+    "graduation_year": 2024,
+    "projects": "Modeled insurance churn risk with interpretable analytics.",
+    "resume_url": "mock://resumes/priya-nair.pdf",
+    "score": 0.84
+  },
+  {
+    "id": "aaaaaaaa-0000-0000-0000-000000000005",
+    "candidate_id": "aaaaaaaa-0000-0000-0000-000000000005",
+    "name": "Muhammad Danish",
+    "skills": ["Cloud", "Networking", "Python", "Docker"],
+    "university": "Multimedia University",
+    "graduation_year": 2025,
+    "projects": "Deployed a cloud monitoring prototype with alert automation.",
+    "resume_url": "mock://resumes/muhammad-danish.pdf",
+    "score": 0.82
+  },
+  {
+    "id": "aaaaaaaa-0000-0000-0000-000000000006",
+    "candidate_id": "aaaaaaaa-0000-0000-0000-000000000006",
+    "name": "Chong Mei Xin",
+    "skills": ["React", "JavaScript", "HTML", "CSS"],
+    "university": "Monash University Malaysia",
+    "graduation_year": 2026,
+    "projects": "Built accessible front-end components for a volunteer marketplace.",
+    "resume_url": "mock://resumes/chong-mei-xin.pdf",
+    "score": 0.8
+  },
+  {
+    "id": "aaaaaaaa-0000-0000-0000-000000000007",
+    "candidate_id": "aaaaaaaa-0000-0000-0000-000000000007",
+    "name": "Arvind Kumar",
+    "skills": ["PostgreSQL", "FastAPI", "Git", "Python"],
+    "university": "HELP University",
+    "graduation_year": 2025,
+    "projects": "Created backend APIs for an event check-in system.",
+    "resume_url": "mock://resumes/arvind-kumar.pdf",
+    "score": 0.79
+  },
+  {
+    "id": "aaaaaaaa-0000-0000-0000-000000000008",
+    "candidate_id": "aaaaaaaa-0000-0000-0000-000000000008",
+    "name": "Sarah Lim",
+    "skills": ["Business Analysis", "Presentation", "SQL", "Figma"],
+    "university": "INTI International University",
+    "graduation_year": 2024,
+    "projects": "Mapped onboarding journeys and delivered a service blueprint.",
+    "resume_url": "mock://resumes/sarah-lim.pdf",
+    "score": 0.76
+  },
+  {
+    "id": "aaaaaaaa-0000-0000-0000-000000000009",
+    "candidate_id": "aaaaaaaa-0000-0000-0000-000000000009",
+    "name": "Farah Ismail",
+    "skills": ["NLP", "Python", "Machine Learning", "Data Analysis"],
+    "university": "Universiti Teknologi Malaysia",
+    "graduation_year": 2026,
+    "projects": "Built a semantic search demo for matching student profiles to jobs.",
+    "resume_url": "mock://resumes/farah-ismail.pdf",
+    "score": 0.9
+  },
+  {
+    "id": "aaaaaaaa-0000-0000-0000-000000000010",
+    "candidate_id": "aaaaaaaa-0000-0000-0000-000000000010",
+    "name": "Daniel Wong",
+    "skills": ["Java", "Spring", "PostgreSQL", "Docker"],
+    "university": "UCSI University",
+    "graduation_year": 2025,
+    "projects": "Implemented a booking service with transactional database logic.",
+    "resume_url": "mock://resumes/daniel-wong.pdf",
+    "score": 0.73
+  }
+]

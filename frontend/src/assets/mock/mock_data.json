@@ -1,0 +1,48 @@
+{
+  "metrics": {
+    "total_logins": 247,
+    "resumes_parsed": 189,
+    "active_sessions": 63,
+    "mentor_bookings": 41,
+    "top_booths": [
+      { "booth_id": "booth_001", "company": "Shell Malaysia", "visits": 84 },
+      { "booth_id": "booth_002", "company": "KPMG", "visits": 71 },
+      { "booth_id": "booth_003", "company": "Maybank", "visits": 68 },
+      { "booth_id": "booth_004", "company": "Huawei Technologies", "visits": 55 },
+      { "booth_id": "booth_005", "company": "Allianz Malaysia", "visits": 49 }
+    ],
+    "applications_over_time": [
+      { "hour": "09:00", "count": 12 },
+      { "hour": "10:00", "count": 31 },
+      { "hour": "11:00", "count": 58 },
+      { "hour": "12:00", "count": 44 },
+      { "hour": "13:00", "count": 27 },
+      { "hour": "14:00", "count": 63 },
+      { "hour": "15:00", "count": 71 },
+      { "hour": "16:00", "count": 52 }
+    ]
+  },
+  "companies": [
+    { "id": "booth_001", "name": "Shell Malaysia", "tier": "Gold", "logo_url": "", "industry": "Energy", "positions": 12 },
+    { "id": "booth_002", "name": "KPMG", "tier": "Gold", "logo_url": "", "industry": "Finance", "positions": 8 },
+    { "id": "booth_003", "name": "Maybank", "tier": "Gold", "logo_url": "", "industry": "Banking", "positions": 15 },
+    { "id": "booth_004", "name": "Huawei Technologies", "tier": "Silver", "logo_url": "", "industry": "Technology", "positions": 20 },
+    { "id": "booth_005", "name": "Allianz Malaysia", "tier": "Silver", "logo_url": "", "industry": "Insurance", "positions": 6 },
+    { "id": "booth_006", "name": "Petronas", "tier": "Gold", "logo_url": "", "industry": "Energy", "positions": 18 },
+    { "id": "booth_007", "name": "TM (Telekom Malaysia)", "tier": "Bronze", "logo_url": "", "industry": "Telecommunications", "positions": 9 },
+    { "id": "booth_008", "name": "Deloitte", "tier": "Silver", "logo_url": "", "industry": "Consulting", "positions": 11 }
+  ],
+  "users": [
+    { "id": "u001", "email": "ali@example.com", "name": "Ali Hassan", "role": "candidate", "created_at": "2026-05-20T08:12:00Z" },
+    { "id": "u002", "email": "siti@example.com", "name": "Siti Aminah", "role": "candidate", "created_at": "2026-05-20T08:23:00Z" },
+    { "id": "u003", "email": "raj@shell.com", "name": "Raj Krishnan", "role": "recruiter", "created_at": "2026-05-19T17:00:00Z" },
+    { "id": "u004", "email": "linda@kpmg.com", "name": "Linda Tan", "role": "recruiter", "created_at": "2026-05-19T17:05:00Z" },
+    { "id": "u005", "email": "admin@talentbank.my", "name": "TalentBank Admin", "role": "admin", "created_at": "2026-05-01T09:00:00Z" }
+  ],
+  "mentor_slots": [
+    { "id": "slot_001", "mentor_id": "u003", "mentor_name": "Raj Krishnan", "company": "Shell Malaysia", "start_time": "2026-05-20T10:00:00Z", "end_time": "2026-05-20T10:30:00Z", "is_booked": true,  "candidate_id": "u001" },
+    { "id": "slot_002", "mentor_id": "u003", "mentor_name": "Raj Krishnan", "company": "Shell Malaysia", "start_time": "2026-05-20T10:30:00Z", "end_time": "2026-05-20T11:00:00Z", "is_booked": false, "candidate_id": null },
+    { "id": "slot_003", "mentor_id": "u004", "mentor_name": "Linda Tan",    "company": "KPMG",          "start_time": "2026-05-20T11:00:00Z", "end_time": "2026-05-20T11:30:00Z", "is_booked": false, "candidate_id": null },
+    { "id": "slot_004", "mentor_id": "u004", "mentor_name": "Linda Tan",    "company": "KPMG",          "start_time": "2026-05-20T14:00:00Z", "end_time": "2026-05-20T14:30:00Z", "is_booked": true,  "candidate_id": "u002" }
+  ]
+}

@@ -1,0 +1,167 @@
+/* ============================================================
+   styles.css — Global design system (TalentBank · Red theme)
+   Layer order: theme → tailwind-base → primeng → tailwind-utilities
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&family=Sora:wght@600;700;800&display=swap');
+@import 'tailwindcss';
+@import 'primeicons/primeicons.css';
+
+@layer theme, base, primeng, utilities;
+
+/* ── Brand tokens ──────────────────────────────────────── */
+:root {
+  --brand-50:  #fff1f2;
+  --brand-100: #ffe4e6;
+  --brand-200: #fecdd3;
+  --brand-300: #fda4af;
+  --brand-400: #fb7185;
+  --brand-500: #f43f5e;
+  --brand-600: #e11d48;  /* primary */
+  --brand-700: #be123c;
+  --brand-800: #9f1239;
+  --brand-900: #881337;
+
+  --bg-0: #0a0608;       /* near-black, warm */
+  --bg-1: #120a0e;
+  --surface: rgba(255, 255, 255, .04);
+  --surface-2: rgba(255, 255, 255, .065);
+  --border: rgba(255, 255, 255, .08);
+  --border-strong: rgba(255, 255, 255, .14);
+  --text: #f5f3f4;
+  --text-muted: #9b8e93;
+
+  --grad-brand: linear-gradient(135deg, #f43f5e 0%, #e11d48 55%, #9f1239 100%);
+  --grad-brand-soft: linear-gradient(135deg, rgba(244,63,94,.18), rgba(225,29,72,.06));
+  --glow-brand: 0 8px 30px -6px rgba(225, 29, 72, .5);
+  --ring-brand: 0 0 0 3px rgba(225, 29, 72, .25);
+}
+
+/* ── Resets ────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body {
+  margin: 0; padding: 0; min-height: 100%;
+  font-family: 'DM Sans', sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(1100px 600px at 85% -10%, rgba(225, 29, 72, .16), transparent 60%),
+    radial-gradient(900px 500px at -10% 110%, rgba(244, 63, 94, .10), transparent 55%),
+    var(--bg-0);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar             { width: 8px; height: 8px; }
+::-webkit-scrollbar-track       { background: transparent; }
+::-webkit-scrollbar-thumb       { background: rgba(225, 29, 72, .3); border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(225, 29, 72, .5); }
+
+::selection { background: rgba(244, 63, 94, .35); color: #fff; }
+
+/* ── Reusable building blocks ──────────────────────────── */
+.font-display { font-family: 'Sora', sans-serif; letter-spacing: -.01em; }
+
+.gradient-text {
+  background: linear-gradient(120deg, #fb7185, #e11d48 60%, #fda4af);
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.glass-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  backdrop-filter: blur(14px);
+  box-shadow: 0 12px 40px -18px rgba(0, 0, 0, .7);
+  transition: transform .35s cubic-bezier(.22,1,.36,1), border-color .35s, box-shadow .35s;
+}
+.glass-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(244, 63, 94, .4);
+  box-shadow: 0 22px 60px -24px rgba(225, 29, 72, .55);
+}
+
+.brand-chip {
+  display: inline-flex; align-items: center; gap: .4rem;
+  padding: .25rem .7rem; border-radius: 99px;
+  font-size: .72rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
+  background: var(--grad-brand-soft);
+  border: 1px solid rgba(244, 63, 94, .3);
+  color: #fda4af;
+}
+
+.btn-glow {
+  background: var(--grad-brand); color: #fff; border: none;
+  border-radius: 12px; padding: .7rem 1.4rem; font-weight: 700; cursor: pointer;
+  box-shadow: var(--glow-brand);
+  transition: transform .2s, box-shadow .2s, filter .2s;
+}
+.btn-glow:hover { transform: translateY(-2px); filter: brightness(1.08); box-shadow: 0 14px 40px -8px rgba(225, 29, 72, .65); }
+.btn-glow:active { transform: translateY(0); }
+
+/* ── Keyframe library ──────────────────────────────────── */
+@keyframes fadeInUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+@keyframes fadeIn   { from { opacity: 0; } to { opacity: 1; } }
+@keyframes scaleIn  { from { opacity: 0; transform: scale(.94); } to { opacity: 1; transform: scale(1); } }
+@keyframes slideInLeft { from { opacity: 0; transform: translateX(-22px); } to { opacity: 1; transform: none; } }
+@keyframes float    { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+@keyframes glowPulse { 0%,100% { box-shadow: 0 0 0 0 rgba(225,29,72,.4); } 50% { box-shadow: 0 0 0 12px rgba(225,29,72,0); } }
+@keyframes shimmer  { 100% { background-position: 200% 0; } }
+@keyframes gradientShift { 0%,100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+
+.anim-fade-up { animation: fadeInUp .6s cubic-bezier(.22,1,.36,1) both; }
+.anim-fade    { animation: fadeIn .6s ease both; }
+.anim-scale   { animation: scaleIn .5s cubic-bezier(.22,1,.36,1) both; }
+.anim-slide   { animation: slideInLeft .5s cubic-bezier(.22,1,.36,1) both; }
+.anim-float   { animation: float 5s ease-in-out infinite; }
+.anim-pulse   { animation: glowPulse 2.4s ease-in-out infinite; }
+.d-1 { animation-delay: .08s; } .d-2 { animation-delay: .16s; }
+.d-3 { animation-delay: .24s; } .d-4 { animation-delay: .32s; }
+.d-5 { animation-delay: .40s; } .d-6 { animation-delay: .48s; }
+
+.skeleton-shimmer {
+  background: linear-gradient(90deg, rgba(255,255,255,.04) 25%, rgba(244,63,94,.12) 37%, rgba(255,255,255,.04) 63%);
+  background-size: 200% 100%; animation: shimmer 1.4s ease infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; }
+}
+
+/* ── PrimeNG recolouring (red) ─────────────────────────── */
+.dark-mode {
+  --p-surface-ground: var(--bg-0);
+  --p-surface-card: var(--surface);
+  --p-surface-border: var(--border);
+  --p-text-color: var(--text);
+  --p-text-muted-color: var(--text-muted);
+}
+
+.p-inputtext, .p-select, .p-password input, .p-datepicker-input, .p-inputnumber-input {
+  background: var(--surface-2) !important;
+  border-color: var(--border-strong) !important;
+  color: var(--text) !important;
+}
+.p-inputtext:focus, .p-select.p-focus, .p-datepicker-input:focus {
+  border-color: var(--brand-500) !important;
+  box-shadow: var(--ring-brand) !important;
+}
+
+.p-datatable .p-datatable-thead > tr > th {
+  background: rgba(255,255,255,.04) !important;
+  color: var(--text-muted) !important;
+  border-color: var(--border) !important;
+  font-size: .8rem;
+}
+.p-datatable .p-datatable-tbody > tr {
+  background: transparent !important; color: var(--text) !important;
+  border-color: rgba(255,255,255,.04) !important;
+  transition: background .15s;
+}
+.p-datatable .p-datatable-tbody > tr:hover { background: rgba(244,63,94,.06) !important; }
+
+/* ── Tiny utilities used by templates ──────────────────── */
+.w-full { width: 100% !important; }
+.mb-4   { margin-bottom: 1rem; }
+.mt-2   { margin-top: .5rem; }

@@ -1,0 +1,24 @@
+# OS / editor
+.DS_Store
+.vscode/
+**/.claude/settings.local.json
+
+# Python
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+.uvicorn.pid
+.uvicorn.port
+
+# Angular / Node
+node_modules/
+dist/
+.angular/
+
+# Local artifacts not for version control
+Archive.zip
+
+# Real person's CV used as a local test fixture — PII, do not commit
+Lai Ee Loon CV.pdf
