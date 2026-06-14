@@ -19,6 +19,8 @@ dist/
 
 # Local artifacts not for version control
 Archive.zip
+Talentbank.zip
+*.zip
 
 # Real person's CV used as a local test fixture — PII, do not commit
 Lai Ee Loon CV.pdf
